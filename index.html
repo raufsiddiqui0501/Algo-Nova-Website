@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algo Nova - Transform Your Future</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+        <div class="circle circle-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <span class="logo-text">ALGO<span class="highlight">NOVA</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#explore" class="nav-link">Explore</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#" class="nav-link-btn" id="loginBtn">
+                    <span>Login</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-rocket"></i>
+                    <span>Next Generation AI</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Transform Your</span>
+                    <span class="title-line gradient-text">Business with AI</span>
+                </h1>
+                <p class="hero-subtitle">Harness the power of artificial intelligence to revolutionize your operations and unlock unprecedented growth</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="getStartedBtn">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-outline">
+                        <i class="fas fa-play"></i>
+                        <span>Watch Demo</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 class="count" data-target="500">1000+</h3>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="count" data-target="50">456+</h3>
+                        <p>AI Experts</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="count" data-target="98">100</h3>
+                        <p>Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="./Assest/futuristic-robot-listening-music-headphones.jpg" alt="AI Technology">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <h4>98%</h4>
+                            <p>Accuracy</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h4>10K+</h4>
+                            <p>Users</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-bolt"></i>
+                        <div>
+                            <h4>Fast</h4>
+                            <p>Processing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-arrow-down"></i>
+        </div>
+    </section>
+
+    <!-- Explore Section -->
+    <section id="explore" class="explore">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Services</span>
+                <h2 class="section-title">Explore AI Solutions</h2>
+                <p class="section-subtitle">Cutting-edge artificial intelligence tools designed to elevate your business</p>
+            </div>
+            
+            <div class="explore-grid">
+                <div class="explore-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="card-header">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <span class="card-badge">Popular</span>
+                    </div>
+                    <div class="card-image">
+                        <img src="./Assest/technology-integrated-everyday-life.jpg" alt="AI Chatbot">
+                    </div>
+                    <h3>AI Chatbots</h3>
+                    <p>Advanced conversational AI that provides natural, human-like interactions with your customers 24/7</p>
+                    <button class="card-btn">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="explore-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-header">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="card-image">
+                        <img src="./Assest/3d-graph-computer-illustration.jpg" alt="Data Analytics">
+                    </div>
+                    <h3>Data Analytics</h3>
+                    <p>Transform raw data into actionable insights with powerful machine learning algorithms</p>
+                    <button class="card-btn">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="explore-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-header">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <span class="card-badge new-badge">New</span>
+                    </div>
+                    <div class="card-image">
+                        <img src="./Assest/macro-eye-iris.jpg" alt="Computer Vision">
+                    </div>
+                    <h3>Computer Vision</h3>
+                    <p>State-of-the-art image recognition and visual processing powered by deep learning</p>
+                    <button class="card-btn">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="explore-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="card-header">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-language"></i>
+                        </div>
+                    </div>
+                    <div class="card-image">
+                        <img src="./Assest/abstract-cybersecurity-concept-design.jpg" alt="NLP">
+                    </div>
+                    <h3>NLP Solutions</h3>
+                    <p>Advanced natural language processing for text analysis and language understanding</p>
+                    <button class="card-btn">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="explore-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-header">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="card-image">
+                        <img src="./Assest/futuristic-scene-with-high-tech-robot-used-construction-industry.jpg" alt="Machine Learning">
+                    </div>
+                    <h3>Machine Learning</h3>
+                    <p>Custom ML models tailored to your specific business needs and objectives</p>
+                    <button class="card-btn">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="explore-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-header">
+                        <div class="card-icon-wrapper">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <div class="card-image">
+                        <img src="./Assest/ai-powered-cybersecurity-biometric-authentication.jpg" alt="AI Security">
+                    </div>
+                    <h3>AI Security</h3>
+                    <p>Intelligent threat detection and advanced cybersecurity solutions for your business</p>
+                    <button class="card-btn">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-container">
+                        <img src="./Assest/human-robot-handshake-collaboration-digital-age.jpg" alt="Our Team">
+                        <div class="experience-badge">
+                            <h3>10+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <span class="section-badge">About Us</span>
+                    <h2 class="section-title">Leading AI Innovation Since 2014</h2>
+                    <p class="about-description">We are pioneers in artificial intelligence, dedicated to creating innovative solutions that transform businesses and improve lives worldwide.</p>
+                    <p class="about-description">Our team of expert data scientists and AI engineers work tirelessly to push the boundaries of what's possible with machine learning and artificial intelligence.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Expert Team</h4>
+                                <p>50+ AI specialists and data scientists</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Proven Results</h4>
+                                <p>500+ successful projects delivered</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>24/7 Support</h4>
+                                <p>Round-the-clock assistance for clients</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Have questions? We'd love to hear from you</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Visit Us</h4>
+                            <p>123 AI Street, Tech City<br>Silicon Valley, CA 94025</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567<br>Mon-Fri, 9AM-6PM</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email Us</h4>
+                            <p>info@algonova.com<br>support@algonova.com</p>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" data-aos="fade-left">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="firstName" required>
+                            <label for="firstName">First Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="lastName" required>
+                            <label for="lastName">Last Name</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" required>
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-brain"></i>
+                    <span>Algo<span class="highlight">Nova</span></span>
+                </div>
+                <p class="footer-text">&copy; 2024 Algo Nova. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="modal" id="authModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-container">
+            <button class="modal-close">&times;</button>
+            
+            <div class="modal-content">
+                <!-- Login Form -->
+                <div class="auth-form active" id="loginForm">
+                    <div class="form-header">
+                        <h2>Welcome Back</h2>
+                        <p>Login to access your account</p>
+                    </div>
+                    <form>
+                        <div class="form-group">
+                            <div class="input-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <input type="email" required>
+                            <label>Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-icon">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <input type="password" required>
+                            <label>Password</label>
+                        </div>
+                        <div class="form-options">
+                            <label class="checkbox">
+                                <input type="checkbox">
+                                <span>Remember me</span>
+                            </label>
+                            <a href="#" class="forgot-link">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Login</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <p class="form-switch">Don't have an account? <a href="#" id="showSignup">Sign Up</a></p>
+                    </form>
+                </div>
+                <!-- Signup Form -->
+                <div class="auth-form" id="signupForm">
+                    <div class="form-header">
+                        <h2>Create Account</h2>
+                        <p>Join us and start your AI journey</p>
+                    </div>
+                    <form>
+                        <div class="form-group">
+                            <div class="input-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <input type="text" required>
+                            <label>Full Name</label>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <input type="email" required>
+                            <label>Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-icon">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <input type="password" required>
+                            <label>Password</label>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-icon">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <input type="password" required>
+                            <label>Confirm Password</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Create Account</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <p class="form-switch">Already have an account? <a href="#" id="showLogin">Login</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
